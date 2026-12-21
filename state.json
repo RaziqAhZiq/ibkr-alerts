@@ -1,79 +1,79 @@
 {
   "VWRA": {
-    "rsi": 40.63,
-    "crossover": "golden",
-    "close": 184.76,
-    "ma50": 188.18,
-    "ma200": 176.14
+    "rsi": 51.33,
+    "crossover": "death",
+    "close": 181.68,
+    "ma50": 184.7216,
+    "ma200": 185.6156
   },
   "ES3": {
-    "rsi": 80.52,
-    "crossover": "golden",
-    "close": 5.8,
-    "ma50": 5.3445,
-    "ma200": 4.9425
+    "rsi": 33.72,
+    "crossover": "death",
+    "close": 4.856,
+    "ma50": 5.2152,
+    "ma200": 5.3266
   },
   "QTUM": {
-    "rsi": 30.6,
-    "crossover": "golden",
-    "close": 132.24,
-    "ma50": 154.0852,
-    "ma200": 125.59
+    "rsi": 57.09,
+    "crossover": "death",
+    "close": 133.12,
+    "ma50": 130.1138,
+    "ma200": 139.4266
   },
   "IONQ": {
-    "rsi": 29.9,
-    "crossover": "golden",
-    "close": 31.99,
-    "ma50": 51.174,
-    "ma200": 46.6994
+    "rsi": 62.82,
+    "crossover": "death",
+    "close": 36.2,
+    "ma50": 30.043,
+    "ma200": 40.3834
   },
   "QBTS": {
-    "rsi": 36.61,
+    "rsi": 57.56,
     "crossover": "death",
-    "close": 16.18,
-    "ma50": 22.6208,
-    "ma200": 23.4265
+    "close": 10.5,
+    "ma50": 10.0012,
+    "ma200": 17.1727
   },
   "NVDA": {
-    "rsi": 37.96,
-    "crossover": "golden",
-    "close": 190.01,
-    "ma50": 207.1172,
-    "ma200": 192.9909
+    "rsi": 46.26,
+    "crossover": "death",
+    "close": 141.48,
+    "ma50": 172.3824,
+    "ma200": 198.7481
   },
   "ALAB": {
-    "rsi": 32.53,
-    "crossover": "golden",
-    "close": 249.74,
-    "ma50": 352.1842,
-    "ma200": 206.552
+    "rsi": 52.95,
+    "crossover": "death",
+    "close": 224.32,
+    "ma50": 231.8204,
+    "ma200": 265.9534
   },
   "PANW": {
-    "rsi": 46.14,
+    "rsi": 70.9,
     "crossover": "golden",
-    "close": 314.15,
-    "ma50": 301.8742,
-    "ma200": 213.1335
+    "close": 493.15,
+    "ma50": 383.4658,
+    "ma200": 308.7504
   },
   "CRWD": {
-    "rsi": 44.51,
+    "rsi": 57.61,
     "crossover": "golden",
-    "close": 179.38,
-    "ma50": 180.0555,
-    "ma200": 132.0228
+    "close": 256.17,
+    "ma50": 239.0492,
+    "ma200": 190.0001
   },
   "TSLA": {
-    "rsi": 25.42,
-    "crossover": "death",
-    "close": 298.32,
-    "ma50": 394.6414,
-    "ma200": 412.7464
+    "rsi": 54.57,
+    "crossover": "golden",
+    "close": 391.44,
+    "ma50": 381.781,
+    "ma200": 379.0473
   },
   "SYM": {
-    "rsi": 43.33,
+    "rsi": 47.03,
     "crossover": "death",
-    "close": 40.34,
-    "ma50": 43.9132,
-    "ma200": 56.3313
+    "close": 34.46,
+    "ma50": 36.8494,
+    "ma200": 44.3501
   }
 }
